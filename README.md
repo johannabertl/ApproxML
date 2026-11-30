@@ -108,9 +108,6 @@ Problem: Estimating the mean vector of a bivariate normal distribution with the 
 test_Rcpp = KDKW_FD_Rcpp(s_obs = c(1,2), theta_0 = c(0.5,1.5), theta_min = c(-5, -5), 
 theta_max = c(5, 5), K = 3000, a = 10, ce = 2, nk = 10, simfun = "Normal",
 fixed_parameters = list(VC = diag(2))) 
-#> 1.7818
-#> 1.66537
-#> 1.5874
 ```
 
 Plot trajectories:
